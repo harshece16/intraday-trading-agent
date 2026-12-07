@@ -183,9 +183,15 @@ and a PR, not a direct commit to `main`. See **[WORKFLOW.md](WORKFLOW.md)**
 for the full picture: branch naming, commit conventions, how solo code
 review actually works without a second person, CI (`.github/workflows/tests.yml`
 runs the full pytest suite on every PR), and an honest note on why branch
-protection isn't platform-enforced here (private repo, free tier — a real,
+protection isn't platform-enforced here (the repo was private on the free tier until 2026-11-26 — a real,
 checked-not-assumed limitation, not an oversight). Open work is tracked on
 [Project #1](https://github.com/users/harshece16/projects/1). Every confirmed
 bug gets a GitHub issue labeled `bug` and a row in
 **[BUG_LOG.md](BUG_LOG.md)**, which lists open bugs and everything fixed so
 far with its PR.
+
+## License
+
+Code: [MIT](LICENSE). Third-party data under `backend/data/` and
+`backend/research/data/` (NSE Indices, IIM Ahmedabad, UTI AMC) is not covered
+and stays under its providers' terms. Nothing here is investment advice.
